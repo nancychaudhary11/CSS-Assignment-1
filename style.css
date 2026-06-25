@@ -1,0 +1,39 @@
+h2 {
+    font-style: italic;
+    color: lightgreen;
+}
+
+#fourth {
+    text-decoration: underline;
+    font-style: italic;
+}
+
+h1 {
+    color: red;
+}
+
+.ways,
+#spacing {
+    color: rgb(133, 37, 37);
+    letter-spacing: 5px
+}
+
+p {
+    color: rgb(167, 35, 35);
+    font-size: larger;
+}
+
+#small {
+    color: rgb(133, 37, 37);
+    font-size: xx-small;
+}
+
+#italic {
+    color: rgb(133, 37, 37);
+    font-size: large;
+    font-style: italic;
+}
+
+#link {
+    color: rgb(133, 37, 37);
+}
