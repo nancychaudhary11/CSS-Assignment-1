@@ -24,22 +24,13 @@ This project displays a basic educational webpage about CSS. It uses headings, o
 
 ## File Structure
 
-```text
 CSS-Assignment-1/
 ├── index.html
 ├── style.css
 └── README.md
-```
 
 ## HTML Concepts Used
 
-- `<!DOCTYPE html>`
-- `<html>`
-- `<head>`
-- `<meta>`
-- `<title>`
-- `<link>`
-- `<body>`
 - Headings: `<h1>`, `<h2>`
 - Lists: `<ol>`, `<ul>`, `<li>`
 - Paragraphs: `<p>`
@@ -58,7 +49,6 @@ CSS-Assignment-1/
 - ID selector
 
 ## How to Run
-
 1. Create an `index.html` file and paste the HTML code into it.
 2. Create a `style.css` file in the same folder.
 3. Paste the CSS code into `style.css`.
@@ -68,5 +58,5 @@ CSS-Assignment-1/
 
 This assignment is useful for practicing the basics of HTML structure and CSS styling. It shows how CSS can change the appearance of webpage content and how classes and IDs can be used to target specific elements.
 
-## Author
+Author
 Nancy Chaudhary
